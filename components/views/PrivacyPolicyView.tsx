@@ -142,7 +142,7 @@ function PrivacyPolicyView() {
           <p className="text-white/80 leading-relaxed mt-4">
             To exercise these rights, contact us at{" "}
             <strong className="text-white">privacy@derbyvilledecks.com</strong>{" "}
-            or call us at <strong className="text-white">(555) 123-4567</strong>
+            or call us at <strong className="text-white">(203) 828-0600</strong>
             .
           </p>
         </>
@@ -195,12 +195,10 @@ function PrivacyPolicyView() {
               <strong className="text-white">Email:</strong>{" "}
               privacy@derbyvilledecks.com
             </p>
+
             <p>
-              <strong className="text-white">Phone:</strong> (555) 123-4567
-            </p>
-            <p>
-              <strong className="text-white">Mail:</strong> 123 Deck Builder
-              Lane, Suite 100, Derbyville, KY 40000
+              <strong className="text-white">Mail:</strong> 2 Klarides Village
+              Dr, Suite 203, Seymour, CT 06483
             </p>
           </div>
         </>

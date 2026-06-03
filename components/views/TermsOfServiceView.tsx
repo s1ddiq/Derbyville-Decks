@@ -193,11 +193,11 @@ function TermsOfServiceView() {
                 legal@derbyvilledecks.com
               </p>
               <p>
-                <strong className="text-white">Phone:</strong> (555) 123-4567
+                <strong className="text-white">Phone:</strong> (203) 828-0600
               </p>
               <p>
-                <strong className="text-white">Mail:</strong> 123 Deck Builder
-                Lane, Suite 100, Derbyville, KY 40000
+                <strong className="text-white">Mail:</strong> 2 Klarides Village
+                Dr, Suite 203, Seymour, CT 06483
               </p>
             </div>
           </div>
