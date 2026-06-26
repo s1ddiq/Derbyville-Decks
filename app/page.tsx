@@ -113,7 +113,7 @@ function Home() {
               className="h-6 hidden md:block"
             />
             <p className="text-xl text-white/90 max-w-xl">
-              We successfully done 90+ projects in 2026, and we&apos;re just
+              We successfully done 90+ projects in 2025, and we&apos;re just
               getting started.
             </p>
           </div>
@@ -136,7 +136,7 @@ function Home() {
           </div>
         </RevealOnScroll>
 
-        <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-6">
+        <div className="grid md:grid-cols-3 lg:grid-cols-4 gap-6">
           {services.map((service, index) => (
             <RevealOnScroll key={index} direction="up" delay={index * 0.1}>
               <Card className="relative overflow-hidden transition-all hover:scale-[1.02] flex flex-col h-full  backdrop-blur-sm ">
@@ -159,12 +159,14 @@ function Home() {
         </div>
 
         <div className="w-full flex justify-center">
-          <Button
-            variant="outline"
-            className="relative border-2 text-3xl bg-white/5 hover:bg-primary  font-bold tracking-widr z-10 mt-auto backdrop-blur-sm w-full md:w-4/8 card-shadow text-primary hover:text-background border-primary py-8 font-serif"
-          >
-            TALK TO US TODAY →
-          </Button>
+          <Link href="#">
+            <Button
+              variant="outline"
+              className="relative border-2 text-3xl bg-white/5 hover:bg-primary  font-bold tracking-widr z-10 mt-auto backdrop-blur-sm w-full md:w-4/8 card-shadow text-primary hover:text-background border-primary py-8 font-serif"
+            >
+              TALK TO US TODAY →
+            </Button>
+          </Link>
         </div>
       </section>
 
@@ -261,7 +263,7 @@ function Home() {
               Our Recent Projects
             </h2>
             <p className="text-xl text-white/90">
-              Take a look at some of our favorite builds
+              Take a look at some of our recent work
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
@@ -273,9 +275,9 @@ function Home() {
                     backgroundImage: `url('/deck (${i}).webp')`,
                   }}
                 >
-                  <p className="text-2xl font-semibold text-white transition-all duration-300  opacity-0 group-hover:opacity-100">
+                  {/* <p className="text-2xl font-semibold text-white transition-all duration-300  opacity-0 group-hover:opacity-100">
                     Deck Project {i}
-                  </p>
+                  </p> */}
                 </Card>
               </RevealOnScroll>
             ))}
