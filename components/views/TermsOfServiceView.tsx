@@ -160,7 +160,7 @@ function TermsOfServiceView() {
               Terms of Service
             </h1>
             <p className="text-white/70 text-lg">
-              Last Updated: April 17th, 2026
+              Last Updated: June 25th, 2026
             </p>
           </div>
         </RevealOnScroll>

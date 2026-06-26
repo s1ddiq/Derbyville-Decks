@@ -159,7 +159,10 @@ function Home() {
         </div>
 
         <div className="w-full flex justify-center">
-          <Link href="#">
+          <Link
+            href="mailto:contact@derbyvilledecks.com"
+            className="relative border-2 text-3xl bg-white/5 hover:bg-primary  font-bold tracking-widr z-10 mt-auto backdrop-blur-sm w-full md:w-4/8 card-shadow text-primary hover:text-background border-primary py-8 font-serif"
+          >
             <Button
               variant="outline"
               className="relative border-2 text-3xl bg-white/5 hover:bg-primary  font-bold tracking-widr z-10 mt-auto backdrop-blur-sm w-full md:w-4/8 card-shadow text-primary hover:text-background border-primary py-8 font-serif"
