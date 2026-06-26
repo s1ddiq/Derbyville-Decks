@@ -51,12 +51,12 @@ function Home() {
         "Replace worn boards, repair & reinforce sagging or rotting structures, and bring your old deck back to life without full replacement. Composite/wood available.",
       badge: "Deck",
     },
-    {
-      title: "Stairs, Railings and Finishing Work",
-      description:
-        "Rebuild or install stairs and railings that meet code. Lattice, trim, and finishing details that give your deck a complete and clean appearance.",
-      badge: "Porch",
-    },
+    // {
+    //   title: "Stairs, Railings and Finishing Work",
+    //   description:
+    //     "Rebuild or install stairs and railings that meet code. Lattice, trim, and finishing details that give your deck a complete and clean appearance.",
+    //   badge: "Porch",
+    // },
     {
       title: "Inspections & Consultation",
       description:
@@ -82,7 +82,7 @@ function Home() {
             alt="Derbyville Decks Emblem"
           />
           <h1 className="text-5xl md:text-8xl leading-tight font-serif">
-            WE BUILD DECKS
+            WE RESTORE DECKS
           </h1>
 
           <motion.p
@@ -91,8 +91,8 @@ function Home() {
             transition={{ delay: 0.3, duration: 0.8 }}
             className="text-white/90 text-center text-xl md:text-2xl max-w-3xl"
           >
-            We build, restore, and design strong and practical decks that make
-            sense for your home and your budget. No over designed luxury
+            We restore and fix decks practically and efficiently in a way that
+            makes sense for your home and your budget. No over designed luxury
             projects and no unnecessary upgrades. Just solid construction, clean
             finishes, and layouts that actually improve how you use this area of
             your home functionally.
@@ -130,9 +130,9 @@ function Home() {
             <h2 className="text-4xl md:text-5xl font-serif">
               Our Deck Services
             </h2>
-            <p className="text-xl text-white/90 mt-4">
+            {/* <p className="text-xl text-white/90 mt-4">
               Custom decks, porches, and outdoor living spaces
-            </p>
+            </p> */}
           </div>
         </RevealOnScroll>
 
@@ -179,13 +179,13 @@ function Home() {
               <p className="text-xl text-white/90 mb-4">
                 Too often, some of our friends in the industry push upgrades and
                 inflate costs by overcomplicating straightforward jobs. We focus
-                on what actually makes a deck good: solid framing, smart layout,
-                and durable materials that look beautiful forever.
+                on what actually makes a deck good: solid structure, smart
+                layout, and durable materials that look beautiful forever.
               </p>
               <p className="text-xl text-white/90">
-                We specialize in practical builds that repair what can be saved,
-                replace what needs to go, and build new decks that are clean and
-                professionally done to stand the test of time.
+                We specialize in practical work that repairs what can be saved
+                and replaces what needs to go to deliver clean and
+                professionally done work that will stand the test of time.
               </p>
             </div>
             <Card className=" backdrop-blur-sm ">
@@ -267,8 +267,15 @@ function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
             {[1, 2, 3, 4].map((i, index) => (
               <RevealOnScroll key={i} direction="up" delay={index * 0.05}>
-                <Card className="aspect-square  backdrop-blur-sm  flex items-center justify-center 0 transition-colors">
-                  <p className="text-base opacity-60">Deck Project {i}</p>
+                <Card
+                  className="group aspect-square bg-cover  backdrop-blur-sm  flex items-center justify-center 0 transition-colors"
+                  style={{
+                    backgroundImage: `url('/deck (${i}).webp')`,
+                  }}
+                >
+                  <p className="text-2xl font-semibold text-white transition-all duration-300  opacity-0 group-hover:opacity-100">
+                    Deck Project {i}
+                  </p>
                 </Card>
               </RevealOnScroll>
             ))}

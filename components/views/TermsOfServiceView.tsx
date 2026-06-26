@@ -33,7 +33,7 @@ function TermsOfServiceView() {
       number: "2",
       title: "Services Provided",
       content:
-        "Derbyville Decks provides professional deck building, restoration, inspection, and consultation services. Our services include but are not limited to wood and composite deck construction, deck restoration and resurfacing, stairs/railings/finishing work, inspections and consultations, and free detailed estimates. All services are subject to availability and project-specific terms outlined in individual contracts.",
+        "Derbyville Decks provides professional deck restoration, inspection, and consultation services. Our services include but are not limited to wood and composite deck repair, restoration and resurfacing, stairs/railings/finishing work, inspections and consultations, and free detailed estimates. All services are subject to availability and project-specific terms outlined in individual contracts.",
     },
     {
       number: "3",
@@ -182,7 +182,7 @@ function TermsOfServiceView() {
 
         <RevealOnScroll delay={0.2}>
           <div className="bg-primary/30 backdrop-blur-sm rounded-lg p-6 border border-white/20 mt-8">
-            <h2 className=" text-2xl mb-3">20. Contact Us</h2>
+            <h2 className=" text-2xl mb-3">Contact Us</h2>
             <p className="text-white/80 leading-relaxed mb-4">
               If you have any questions about these Terms of Service, please
               contact us:
@@ -195,10 +195,10 @@ function TermsOfServiceView() {
               <p>
                 <strong className="text-white">Phone:</strong> (203) 828-0600
               </p>
-              <p>
+              {/* <p>
                 <strong className="text-white">Mail:</strong> 2 Klarides Village
                 Dr, Suite 203, Seymour, CT 06483
-              </p>
+              </p> */}
             </div>
           </div>
         </RevealOnScroll>
