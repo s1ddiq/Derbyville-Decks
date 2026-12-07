@@ -50,7 +50,7 @@ function SiteHeader({
           <Link href="/">
             {/* Optional logo placeholder */}
             <Image
-              src="/gold-rec.svg"
+              src="/TEXT.svg"
               width={180}
               height={128}
               alt="Derbyville Decks Logo"
