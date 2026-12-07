@@ -114,7 +114,7 @@ function Home() {
       <RevealOnScroll direction="up">
         <section className="max-w-7xl mx-auto px-6 py-20 text-center">
           <div className="flex flex-col md:flex-row items-center justify-center gap-6">
-            <h2 className="text-4xl font-serif">90+ projects in 2025</h2>
+            <h2 className="text-4xl font-serif">90+ projects in 2026</h2>
             <Image
               src="/line.svg"
               alt="Divider"
